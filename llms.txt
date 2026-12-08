@@ -10,8 +10,8 @@ Scout by Waggle (also written "Waggle Scout") is a product of Waggle (formerly H
 - Markets: United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman
 - Creators: more than 300,000 on Instagram and TikTok, more than 135,000 of them based in the Gulf, and growing every day
 - Briefs: plain language, in English or Arabic
-- Results: creators only (no shops, brands or pages), matched to home market and topic
-- Proof: stories and reels that tag a brand are captured before they disappear and filed under the right campaign
+- Results: filtered to individual creators rather than shops, brands or pages, matched to home market and topic
+- Proof: once the brand or agency Instagram account is connected, stories and reels that tag the brand are saved before they disappear and filed under the right campaign
 - Reports: live client report links with a password and an expiry from one day to one month; PDF, PowerPoint and Excel exports
 - Who it is for: influencer marketing agencies, brands and in-house marketing teams in the Middle East
 
@@ -22,12 +22,13 @@ Scout by Waggle (also written "Waggle Scout") is a product of Waggle (formerly H
 - Agency: AED 1,799 per month (AED 17,990 per year)
 - Enterprise: custom pricing
 - Annual billing includes two months free
+- Access is by demo or request; the Waggle team sets up each workspace
 
 ## Product
 
-- [Verified creator discovery](https://scout.waggle.ae/#discovery): home-market and topic fit, lookalikes, brand history, instant handle lookup
+- [Verified creator discovery](https://scout.waggle.ae/#discovery): home-market and topic fit, lookalikes, brand history, handle lookup
 - [Campaign and brand approval portal](https://scout.waggle.ae/#campaigns): brief reading, campaign workspaces, client approvals, roster, seeding and PR boxes
-- [24/7 automatic story and reel proof capture](https://scout.waggle.ae/#proof)
+- [24/7 automatic story and reel proof capture](https://scout.waggle.ae/#proof): tagged stories and reels saved before they disappear
 - [Creator outreach and rate intelligence](https://scout.waggle.ae/#outreach)
 - [Live executive brand reports](https://scout.waggle.ae/#reports)
 - [Regional trends and cultural moments](https://scout.waggle.ae/#trends)
