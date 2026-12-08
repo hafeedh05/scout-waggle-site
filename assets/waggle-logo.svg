@@ -13,39 +13,7 @@
 <linearGradient id="ribbon-violet" gradientUnits="userSpaceOnUse" x1="448" y1="40" x2="334" y2="236">
 <stop stop-color="#7C42F5"/><stop offset="1" stop-color="#6550F4"/>
 </linearGradient>
-<mask id="waggle-unfold-mask" maskUnits="userSpaceOnUse" x="-60" y="-60" width="625" height="355">
-  <path class="waggle-unfold-path" d="M40 70 C62 79 98 187 130 187 C162 187 213 51 252 51 C291 51 333 187 369 187 C411 187 442 69 464 69" pathLength="1000" fill="none" stroke="white" stroke-width="130" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1000" stroke-dashoffset="0"/>
-</mask></defs><style>
-  .waggle-unfold-path { animation: waggle-unfold 4.8s ease-in-out infinite; }
-  .waggle-dance { transform-origin: 252px 117px; animation: waggle-dance 4.8s linear infinite; }
-  .waggle-dance--compact { animation-name: waggle-dance-compact; }
-  @keyframes waggle-unfold {
-    0% { stroke-dashoffset: 1000; }
-    31% { stroke-dashoffset: 0; }
-    100% { stroke-dashoffset: 0; }
-  }
-  @keyframes waggle-dance {
-    /* The soundtrack's final attack is at about 2.66s of its 4.8s master. */
-    0%, 53.5% { transform: none; }
-    55.4% { transform: translate(3px, -8px) rotate(-5deg); }
-    57.5% { transform: translate(-3px, 6px) rotate(4deg); }
-    60% { transform: translate(2px, -4px) rotate(-2.5deg); }
-    62.5% { transform: translate(-1px, 2px) rotate(1.5deg); }
-    66%, 100% { transform: none; }
-  }
-  @keyframes waggle-dance-compact {
-    0%, 53.5% { transform: none; }
-    55.4% { transform: translate(2px, -4px) rotate(-4deg); }
-    57.5% { transform: translate(-2px, 3px) rotate(3deg); }
-    60% { transform: translate(1px, -2px) rotate(-2deg); }
-    62.5% { transform: translate(-1px, 1px) rotate(1deg); }
-    66%, 100% { transform: none; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .waggle-unfold-path { animation: none; stroke-dashoffset: 0; }
-    .waggle-dance, .waggle-dance--compact { animation: none; }
-  }
-</style><g class="waggle-dance" mask="url(#waggle-unfold-mask)"><path fill="url(#ribbon-core)" d="M0 70
+</defs><path fill="url(#ribbon-core)" d="M0 70
 C0 47 17 30 40 30 C62 30 79 44 89 66 L130 142
 L200 37 C219 11 236 0 253 0 C275 0 291 16 304 36 L376 142
 L416 62 C427 41 447 30 464 30 C489 30 504 47 504 68
@@ -60,7 +28,7 @@ L4 85 C1 79 0 75 0 70 Z"/><path fill="url(#ribbon-violet)" d="M291 192 C304 211 
 C351 190 358 176 365 163 L416 62
 C427 41 447 30 464 30 C489 30 504 47 504 68
 C504 75 502 81 499 88 L465 158
-C440 211 416 234 368 234 C335 234 310 221 291 192 Z"/></g><g transform="translate(552 0)"><g fill="#10152B">
+C440 211 416 234 368 234 C335 234 310 221 291 192 Z"/><g transform="translate(552 0)"><g fill="#10152B">
 
 
   <g fill="#10152B" fill-rule="evenodd">

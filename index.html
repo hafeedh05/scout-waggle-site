@@ -440,6 +440,41 @@ td.us{background:rgba(49,85,244,.04)}
 .foot-base{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
 .foot-base a:hover{color:var(--ink)}
 
+/* sample search */
+.try{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-lg),var(--shadow);padding:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px}
+.try-form label{display:block;font-size:13px;font-weight:650;color:var(--ink);margin:0 0 6px}
+.try-brief{display:flex;gap:8px;align-items:center;border:1.5px solid rgba(49,85,244,.35);background:#fff;border-radius:14px;padding:6px 6px 6px 14px;box-shadow:0 0 0 4px rgba(49,85,244,.07)}
+.try-brief svg{width:18px;height:18px;color:var(--blue);flex:none}
+.try-brief input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:15px;color:var(--ink);background:transparent;padding:8px 0}
+.try-brief .btn{height:40px;padding:0 16px;font-size:14px}
+.try-chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 20px}
+.try-chips button{border:1px solid var(--line-2);background:var(--surface);border-radius:999px;padding:6px 11px;font:inherit;font-size:12.5px;font-weight:600;color:var(--ink-2);cursor:pointer}
+.try-chips button:hover{border-color:var(--ink)}
+.try-selects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.try-selects select{width:100%;min-width:0;height:42px;border:1px solid var(--line-2);border-radius:12px;background:#fff;font:inherit;font-size:14px;color:var(--ink);padding:0 10px}
+.try-note{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.5}
+.try-understood{font-size:13px;color:var(--ink-2);margin-top:14px;line-height:1.5;min-height:0}
+.try-understood:empty{display:none}
+.try-brief:focus-within{outline:2px solid var(--blue);outline-offset:3px}
+.try-chips button[aria-pressed="true"]{border-color:var(--ink);background:var(--day-2)}
+.try-out{min-width:0}
+.try-count{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.try-count b{font-size:clamp(36px,5vw,52px);font-weight:780;letter-spacing:-.04em;color:var(--ink);line-height:1}
+.try-count span{font-size:15px;color:var(--body)}
+.try-sub{font-size:13px;color:var(--muted);margin:6px 0 14px}
+.try-cards{display:grid;gap:8px}
+.try-lock{margin-top:12px;border-radius:14px;padding:14px;background:linear-gradient(90deg,rgba(32,214,233,.08),rgba(124,66,245,.08));border:1px solid rgba(49,85,244,.18);display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.try-lock p{font-size:13.5px;color:var(--ink);font-weight:600;max-width:340px}
+.try-lock p small{display:block;font-weight:500;color:var(--muted);margin-top:2px}
+.try-lock .btn{height:40px;padding:0 16px;font-size:14px}
+.try-sample{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+.hero-try{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;font-weight:600;color:var(--indigo-text);margin:-12px 0 26px}
+.hero-try svg{width:14px;height:14px}
+.hero .shell>*,.feature>*{min-width:0}
+.cstats{min-width:0}
+@media (max-width:960px){.try{grid-template-columns:minmax(0,1fr);padding:22px}}
+@media (max-width:720px){.try-selects{grid-template-columns:minmax(0,1fr)}.try-brief .btn{padding:0 12px}.ccard .cstats{flex-wrap:wrap;gap:4px 14px}}
+
 /* motion */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .reveal.in{opacity:1;transform:none}
@@ -530,6 +565,7 @@ td.us{background:rgba(49,85,244,.04)}
   </div>
 </header>
 <nav class="mobile-nav" id="mnav" aria-label="Mobile">
+  <a href="#try">Try a sample search</a>
   <a href="#discovery">Discovery</a>
   <a href="#campaigns">Campaigns</a>
   <a href="#proof">Deliverables</a>
@@ -554,6 +590,7 @@ td.us{background:rgba(49,85,244,.04)}
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         <a class="btn btn-ghost" href="https://waggle.ae/contact?ref=scout-access#brief">Request access</a>
       </div>
+      <a class="hero-try" href="#try">Try a sample search <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
       <ul class="facts">
         <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>300,000+</strong> creators and growing</span></li>
         <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.2l2 2 4-4.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>All <strong>6 GCC</strong> markets</span></li>
@@ -596,6 +633,56 @@ td.us{background:rgba(49,85,244,.04)}
       <div class="stat"><b>135,000+</b><span>creators based in the Gulf</span></div>
       <div class="stat"><b>Seconds</b><span>from a plain-English brief to the first matching creators</span></div>
       <div class="stat"><b>Zero logins</b><span>no Instagram passwords needed to track deliverables</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLE SEARCH -->
+<section class="sec" id="try" aria-labelledby="try-title">
+  <div class="shell">
+    <div class="sec-head reveal">
+      <span class="kicker">Try a sample search</span>
+      <h2 id="try-title">How many creators fit your brief?</h2>
+      <p>Pick a topic, place and follower size, or type a short brief in English or Arabic, to see how many creators in Scout fit it.</p>
+    </div>
+    <div class="try reveal">
+      <form class="try-form" id="try-form" novalidate hidden>
+        <label for="try-q">Your brief</label>
+        <div class="try-brief">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4" stroke-linecap="round"/></svg>
+          <input id="try-q" name="q" type="text" autocomplete="off" placeholder="e.g. Beauty in Riyadh, 10K+" value="Beauty in Riyadh, 10K+">
+          <button class="btn btn-dark" type="submit">Search</button>
+        </div>
+        <div class="try-chips" role="group" aria-label="Example briefs">
+          <button type="button" data-q="Beauty in Riyadh, 10K+">Beauty in Riyadh, 10K+</button>
+          <button type="button" data-q="Fitness in Abu Dhabi, 10K+">Fitness in Abu Dhabi, 10K+</button>
+          <button type="button" data-q="Food in Kuwait, 50K+">Food in Kuwait, 50K+</button>
+          <button type="button" data-q="Modest fashion in the UAE, 100K+">Modest fashion in the UAE, 100K+</button>
+          <button type="button" data-q="Cars in Saudi Arabia, 10K+">Cars in Saudi Arabia, 10K+</button>
+          <button type="button" data-q="Mums in Dubai, 1K+">Mums in Dubai, 1K+</button>
+        </div>
+        <div class="try-selects">
+          <div><label for="try-niche">Topic</label><select id="try-niche"></select></div>
+          <div><label for="try-loc">Based in</label><select id="try-loc"></select></div>
+          <div><label for="try-floor">Followers</label><select id="try-floor"></select></div>
+        </div>
+        <p class="try-understood" id="try-understood"></p>
+        <p class="try-note">Counts are a snapshot as of <span id="try-asof">8 December 2026</span>: creators labelled with the topic from their own posts and with a known home market, with shops, brands and private accounts left out. They are a part of the Scout pool. Topics are broad, so a creator can appear under more than one. Your full search in Scout adds every filter you need.</p>
+      </form>
+      <div class="try-out" id="try-out">
+        <div class="try-count" role="status" aria-atomic="true"><b id="try-n">379</b><span id="try-label">creators in this snapshot fit Beauty in Riyadh with 10K+ followers</span></div>
+        <div id="try-sample"><p class="try-sub">Here is what results look like. These sample profiles are fictional.</p>
+        <p class="try-sample">Fictional sample profiles</p></div>
+        <div class="try-cards" id="try-cards" aria-live="off">
+          <div class="ccard"><div class="av a2" aria-hidden="true">LS</div><div><div class="cname">Lama S.</div><div class="csub">Skincare routines · Riyadh</div><div class="tags"><span class="tag">Home market: KSA</span><span class="tag">Beauty</span></div></div><div class="cstats"><b>24.6K</b>followers<br><b>4.8%</b>engagement</div></div>
+          <div class="ccard"><div class="av a1" aria-hidden="true">RA</div><div><div class="cname">Reem A.</div><div class="csub">Makeup artist · Riyadh</div><div class="tags"><span class="tag">Home market: KSA</span><span class="tag">Beauty</span></div></div><div class="cstats"><b>61.3K</b>followers<br><b>3.9%</b>engagement</div></div>
+          <div class="ccard"><div class="av a4" aria-hidden="true">NH</div><div><div class="cname">Nouf H.</div><div class="csub">Haircare &amp; fragrance · Riyadh</div><div class="tags"><span class="tag">Home market: KSA</span><span class="tag">Beauty</span></div></div><div class="cstats"><b>132K</b>followers<br><b>3.1%</b>engagement</div></div>
+        </div>
+        <div class="try-lock">
+          <p id="try-lock-text">Open these creators in your workspace, with their recent posts and engagement.<small>Numbers change as Scout updates. Request access and the Waggle team will set up your workspace.</small></p>
+          <a class="btn btn-dark" href="https://waggle.ae/contact?ref=scout-sample-search#brief">Request access</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -829,6 +916,7 @@ td.us{background:rgba(49,85,244,.04)}
         <li><span class="ck"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5l2.5 2.5L11 4.5"/></svg></span><span><b>Media value in AED.</b> Value delivery against your own rate card, in dirhams.</span></li>
         <li><span class="ck"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5l2.5 2.5L11 4.5"/></svg></span><span><b>PDF, PowerPoint and Excel.</b> Download the same report as a file whenever a client asks for one.</span></li>
       </ul>
+      <a class="hero-try" style="margin:22px 0 0" href="report.html">See a sample report <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
     </div>
     <div class="panel reveal" role="img" aria-label="Illustrative live client report with fictional figures and a password-protected share link">
       <div class="ph">Ramadan Launch · Live report <small>Updated just now</small></div>
@@ -1101,6 +1189,8 @@ td.us{background:rgba(49,85,244,.04)}
           <li><a href="#reports">Live reports</a></li>
           <li><a href="#trends">Trends &amp; moments</a></li>
           <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#try">Sample search</a></li>
+          <li><a href="report.html">Sample report</a></li>
         </ul>
       </div>
       <div>
@@ -1154,6 +1244,118 @@ td.us{background:rgba(49,85,244,.04)}
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
   els.forEach(function(e){io.observe(e);});
+})();
+</script>
+<script type="application/json" id="pool-data">{"asOf":"8 December 2026","floors":[1000,10000,50000,100000,500000],"locations":{"gcc":"the GCC","uae":"the UAE","dubai":"Dubai","abu-dhabi":"Abu Dhabi","sharjah":"Sharjah","ksa":"Saudi Arabia","riyadh":"Riyadh","jeddah":"Jeddah","qatar":"Qatar","kuwait":"Kuwait","bahrain":"Bahrain","oman":"Oman"},"niches":{"fashion":"Fashion","modest":"Modest fashion","beauty":"Beauty","fitness":"Fitness","food":"Food","travel":"Travel","family":"Family & mums","luxury":"Luxury","auto":"Automotive","tech":"Tech & gaming","home":"Home & interiors","entertainment":"Comedy & entertainment","sports":"Sports","pets":"Pets"},"counts":{"fashion":{"gcc":[12960,7870,3979,2680,767],"uae":[8038,4759,2424,1658,502],"dubai":[5866,3454,1728,1178,346],"abu-dhabi":[983,577,282,198,60],"sharjah":[216,126,68,44,11],"ksa":[1966,1255,652,430,118],"riyadh":[567,365,179,117,29],"jeddah":[325,229,104,65,17],"qatar":[854,548,268,179,45],"kuwait":[704,481,269,177,52],"bahrain":[468,273,126,79,18],"oman":[930,554,240,157,32]},"modest":{"gcc":[6984,4604,2413,1666,450],"uae":[4013,2578,1383,980,291],"dubai":[2822,1798,949,669,187],"abu-dhabi":[488,315,170,129,39],"sharjah":[126,75,38,25,5],"ksa":[1190,832,435,285,63],"riyadh":[341,238,115,69,12],"jeddah":[196,153,76,45,13],"qatar":[464,319,162,114,24],"kuwait":[404,299,175,117,36],"bahrain":[275,164,81,50,11],"oman":[638,412,177,120,25]},"beauty":{"gcc":[10379,6624,3373,2257,621],"uae":[6190,3882,2023,1401,419],"dubai":[4578,2829,1446,996,304],"abu-dhabi":[621,417,217,152,42],"sharjah":[159,85,45,25,4],"ksa":[1709,1141,590,368,93],"riyadh":[559,379,194,118,26],"jeddah":[329,226,104,61,13],"qatar":[694,454,210,139,33],"kuwait":[675,467,257,168,39],"bahrain":[466,279,119,73,14],"oman":[645,401,174,108,23]},"fitness":{"gcc":[5771,2982,1269,839,218],"uae":[3965,2042,869,582,155],"dubai":[2972,1550,677,459,119],"abu-dhabi":[524,271,90,55,17],"sharjah":[66,30,16,8,2],"ksa":[778,426,207,140,37],"riyadh":[268,155,77,50,12],"jeddah":[162,88,33,20,5],"qatar":[341,168,58,35,11],"kuwait":[282,153,68,34,5],"bahrain":[163,71,16,12,3],"oman":[242,122,51,36,7]},"food":{"gcc":[8160,5247,2420,1527,375],"uae":[3782,2369,1115,732,207],"dubai":[2493,1580,751,495,147],"abu-dhabi":[505,307,125,78,23],"sharjah":[154,82,45,29,6],"ksa":[1820,1179,603,396,97],"riyadh":[560,378,183,127,26],"jeddah":[323,225,113,66,14],"qatar":[650,426,153,88,12],"kuwait":[798,578,295,160,34],"bahrain":[449,304,115,69,9],"oman":[661,391,139,82,16]},"travel":{"gcc":[7795,4310,1922,1248,323],"uae":[4629,2537,1162,774,215],"dubai":[3136,1700,770,517,145],"abu-dhabi":[659,390,176,112,32],"sharjah":[143,76,33,20,4],"ksa":[1184,652,299,189,37],"riyadh":[325,183,77,46,8],"jeddah":[188,103,48,32,8],"qatar":[481,275,124,78,24],"kuwait":[338,212,92,60,10],"bahrain":[206,127,55,35,7],"oman":[957,507,190,112,30]},"family":{"gcc":[1834,1043,522,360,106],"uae":[1068,592,317,224,71],"dubai":[730,405,216,156,52],"abu-dhabi":[154,83,41,26,9],"sharjah":[39,18,10,7,1],"ksa":[295,147,76,51,17],"riyadh":[81,45,17,11,3],"jeddah":[49,33,16,11,5],"qatar":[133,83,36,25,8],"kuwait":[132,94,40,26,5],"bahrain":[86,47,16,12,2],"oman":[120,80,37,22,3]},"luxury":{"gcc":[1371,984,557,351,90],"uae":[809,564,323,213,56],"dubai":[565,376,216,138,33],"abu-dhabi":[118,93,49,35,10],"sharjah":[33,25,13,9,3],"ksa":[152,110,62,41,12],"riyadh":[42,34,19,14,3],"jeddah":[38,26,13,7,3],"qatar":[112,85,42,27,8],"kuwait":[84,62,38,28,6],"bahrain":[135,105,54,19,4],"oman":[79,58,38,23,4]},"auto":{"gcc":[6424,3607,1725,1088,285],"uae":[3592,1992,980,645,201],"dubai":[2155,1181,575,378,113],"abu-dhabi":[814,478,251,162,56],"sharjah":[94,46,21,13,3],"ksa":[1017,549,264,162,34],"riyadh":[273,147,75,42,13],"jeddah":[164,89,35,20,1],"qatar":[507,320,155,96,25],"kuwait":[346,231,105,60,11],"bahrain":[258,150,65,37,2],"oman":[704,365,156,88,12]},"tech":{"gcc":[1917,1273,675,468,125],"uae":[949,616,333,241,73],"dubai":[619,396,211,157,52],"abu-dhabi":[134,90,46,35,9],"sharjah":[34,27,19,11,2],"ksa":[386,262,140,104,28],"riyadh":[110,72,30,23,4],"jeddah":[91,50,24,18,8],"qatar":[164,108,57,36,8],"kuwait":[184,133,73,46,12],"bahrain":[118,77,32,15,1],"oman":[116,77,40,26,3]},"home":{"gcc":[1257,796,375,241,52],"uae":[821,481,211,133,26],"dubai":[664,389,166,100,21],"abu-dhabi":[71,41,11,8,2],"sharjah":[24,11,7,2,0],"ksa":[149,107,59,45,18],"riyadh":[62,43,21,15,5],"jeddah":[28,19,13,9,5],"qatar":[73,53,30,17,2],"kuwait":[75,56,22,16,2],"bahrain":[51,38,21,11,2],"oman":[88,61,32,19,2]},"entertainment":{"gcc":[2881,1725,823,544,156],"uae":[1624,970,478,318,102],"dubai":[1121,655,313,211,66],"abu-dhabi":[265,169,83,58,21],"sharjah":[58,31,14,5,1],"ksa":[486,308,146,99,25],"riyadh":[180,107,50,35,7],"jeddah":[106,75,34,26,9],"qatar":[261,151,75,50,8],"kuwait":[172,111,56,37,10],"bahrain":[136,74,25,13,2],"oman":[202,111,43,27,9]},"sports":{"gcc":[1364,777,335,215,71],"uae":[660,371,149,95,34],"dubai":[380,204,83,49,20],"abu-dhabi":[158,100,36,27,9],"sharjah":[29,17,6,4,1],"ksa":[285,166,84,65,22],"riyadh":[99,54,25,18,8],"jeddah":[60,37,13,11,4],"qatar":[184,113,54,37,10],"kuwait":[80,42,17,6,1],"bahrain":[66,38,13,4,0],"oman":[89,47,18,8,4]},"pets":{"gcc":[498,276,117,72,7],"uae":[291,150,66,44,2],"dubai":[177,88,37,27,2],"abu-dhabi":[58,28,13,8,0],"sharjah":[7,5,3,2,0],"ksa":[81,45,21,12,4],"riyadh":[22,14,8,4,0],"jeddah":[14,8,1,0,0],"qatar":[33,23,11,4,0],"kuwait":[33,21,9,6,1],"bahrain":[36,24,9,6,0],"oman":[24,13,1,0,0]}}}</script>
+<script>
+(function(){
+  var el=document.getElementById('pool-data'); if(!el) return;
+  var D; try{D=JSON.parse(el.textContent);}catch(e){return;}
+  var $=function(id){return document.getElementById(id);};
+  var nS=$('try-niche'), lS=$('try-loc'), fS=$('try-floor'), q=$('try-q'), form=$('try-form'), out=$('try-out');
+  if(!nS||!lS||!fS||!q||!form||!out||!D.counts||!D.floors) return;
+  function opt(sel,val,label){var o=document.createElement('option');o.value=val;o.textContent=label;sel.appendChild(o);}
+  function fmtK(n){return n>=1000000?(n/1000000)+'M':n>=1000?(n/1000)+'K':String(n);}
+  opt(nS,'','Pick a topic');
+  Object.keys(D.niches).forEach(function(k){opt(nS,k,D.niches[k]);});
+  Object.keys(D.locations).forEach(function(k){var l=D.locations[k];opt(lS,k,l.charAt(0).toUpperCase()+l.slice(1));});
+  D.floors.forEach(function(f,i){opt(fS,String(i),fmtK(f)+'+');});
+  var AR='؀-ۿ', PRE='(?:ال|وال|بال|لل|و|ب|ل)?';
+  function rx(en,ar){var parts=[]; if(en)parts.push('(?:^|[^a-z'+AR+'])(?:'+en+')(?![a-z'+AR+'])'); if(ar)parts.push('(?:^|[^a-z'+AR+'])'+PRE+'(?:'+ar+')(?![a-z'+AR+'])'); return new RegExp(parts.join('|'),'gi');}
+  // Order does not decide priority: the earliest match in the brief wins. Multiple matches are reported.
+  var NICHE={
+    modest:rx('modest|abayas?|hijabi?s?|hijab styling','عبايات|عباية|حجاب'),
+    beauty:rx('beauty|makeup|make-up|make up|skincare|skin care|haircare|hair care|hairstyl\\w*|cosmetics?|fragrances?|perfumes?|nails?|nail art','جمال|مكياج|ميكب|بشرة|عطور|تجميل|بيوتي'),
+    fashion:rx('fashion|stylists?|ootd|outfits?|clothing|clothes|streetwear|menswear|womenswear','ازياء|أزياء|موضة|ملابس|فاشن'),
+    fitness:rx('fitness|gym|workouts?|yoga|pilates|personal trainers?|fitness coach(?:es)?|strength coach(?:es)?|trainers?|runners?|marathons?|bodybuilding|crossfit|wellness','لياقة|تمرين|جيم|كمال اجسام|كمال الأجسام'),
+    food:rx('food\\w*|chefs?|home cooks?|home cooking|cooking|recipes?|restaurants?|cafes?|coffee|desserts?|bakers?|baking','طبخ|اكل|أكل|مطاعم|قهوة|حلويات'),
+    travel:rx('travel\\w*|hotels?|tourism|staycations?','سفر|سياحة|مسافر'),
+    family:rx('mums?|moms?|mommy|mummy|mothers?|family|families|parents?|parenting|kids|baby|babies','امهات|أمهات|ماما|عائلة|اطفال|أطفال'),
+    luxury:rx('luxury|watches|jewellery|jewelry','فخامة|ساعات|مجوهرات'),
+    auto:rx('cars?|auto|automotive|motoring|supercars?|car reviewers?','سيارات|سيارة'),
+    tech:rx('tech|technology|gadgets?|gaming|gamers?|esports|video games','تقنية|العاب|ألعاب'),
+    home:rx('interiors?|interior design|home decor|decor|home tours?','ديكور'),
+    entertainment:rx('comedy|comedians?|funny|entertainment|music|singers?|dancers?|dance','كوميديا|كوميدي|مضحك|اغاني|أغاني|رقص'),
+    sports:rx('sports?|football|soccer|padel|tennis|golf|athletes?','رياضة|كرة|كورة'),
+    pets:rx('pets?|cats?|dogs?|horses?|falcons?|falconry','قطط|كلاب|خيول|خيل|صقور')
+  };
+  // Briefs about services rather than creator topics: no count rather than a wrong one.
+  var NOT_TOPIC=rx('life coach(?:es)?|career coach(?:es)?|business coach(?:es)?|real estate|property agents?|agencies','');
+  var LOC={
+    'abu-dhabi':rx('abu ?dhabi|al ain','ابوظبي|أبوظبي|ابو ظبي|أبو ظبي|العين'),
+    dubai:rx('dubai','دبي'),
+    sharjah:rx('sharjah','شارقة'),
+    riyadh:rx('riyadh','رياض'),
+    jeddah:rx('jeddah|jedda','جدة'),
+    uae:rx('uae|u\\.a\\.e\\.?|emirates|emirati','امارات|إمارات'),
+    ksa:rx('ksa|saudi(?: arabia)?','سعودية|سعودي'),
+    qatar:rx('qatar|doha','قطر|دوحة'),
+    kuwait:rx('kuwait','كويت'),
+    bahrain:rx('bahrain|manama','بحرين|منامة'),
+    oman:rx('oman|muscat','عمان|مسقط'),
+    gcc:rx('gcc|gulf|middle east','خليج')
+  };
+  // Places Scout covers that this sample table does not break out on their own.
+  var NEAR=rx('ajman|ras al khaimah|rak|fujairah|umm al quwain|khobar|dammam|makkah|mecca|madinah|medina|abha|lusail|salmiya|salalah|muharraq','عجمان|رأس الخيمة|الخبر|دمام|مكة|مدينة');
+  var NEAR_COUNTRY={ajman:'uae','ras al khaimah':'uae',rak:'uae',fujairah:'uae','umm al quwain':'uae',khobar:'ksa',dammam:'ksa',makkah:'ksa',mecca:'ksa',madinah:'ksa',medina:'ksa',abha:'ksa',lusail:'qatar',salmiya:'kuwait',salalah:'oman',muharraq:'bahrain'};
+  function matches(map,t){var found=[];Object.keys(map).forEach(function(k){map[k].lastIndex=0;var m=map[k].exec(t);if(m)found.push({k:k,at:m.index});});found.sort(function(a,b){return a.at-b.at;});return found;}
+  function normalise(t){return String(t||'').toLowerCase().replace(/[٠-٩]/g,function(d){return String(d.charCodeAt(0)-0x0660);}).replace(/[۰-۹]/g,function(d){return String(d.charCodeAt(0)-0x06F0);}).replace(/(\d),(?=\d{3}\b)/g,'$1');}
+  function parseFloor(t){
+    var re=/(\d+(?:\.\d+)?)\s*(k|m|thousand|million|الف|ألف|آلاف|الاف|مليون)?(?![a-z؀-ۿ])/gi, m, v=null, range=false, seen=0;
+    while((m=re.exec(t))){var x=parseFloat(m[1]), u=(m[2]||'').toLowerCase();
+      if(u==='k'||u==='thousand'||/^[اأآ]لا?ف$|^الاف$/.test(u))x*=1000; else if(u==='m'||u==='million'||u==='مليون')x*=1000000;
+      if(!u && x<1000) continue;
+      seen++; if(v===null)v=x;}
+    if(v===null) return null;
+    if(seen>1||/\d\s*(?:-|to|–|الى|إلى)\s*\d/.test(t)) range=true;
+    var best=0; D.floors.forEach(function(f,i){if(v>=f)best=i;});
+    return {i:best, exact:!range&&v===D.floors[best], value:v};
+  }
+  var POOL={beauty:['Skincare routines','Makeup artist','Haircare & fragrance'],modest:['Modest styling','Abaya edits','Hijab tutorials'],fashion:['Everyday outfits','Streetwear','Menswear & tailoring'],fitness:['Strength coach','Pilates & yoga','Running & nutrition'],food:['Home cooking','Coffee & cafes','Restaurant reviews'],travel:['Hotel stays','Weekend trips','Desert & adventure'],family:['Family life','New mum diaries','Kids activities'],luxury:['Watches','Jewellery','Luxury living'],auto:['Car reviews','Supercars','Off-road trips'],tech:['Phones & gadgets','Mobile gaming','PC & console gaming'],home:['Interior design','Home organising','Home tours'],entertainment:['Comedy sketches','Music covers','Dance trends'],sports:['Football','Padel & tennis','Golf'],pets:['Cats & dogs','Horses','Falconry']};
+  var NAMES=[['Lama','S.'],['Reem','A.'],['Nouf','H.'],['Omar','K.'],['Sara','M.'],['Yousef','B.'],['Hessa','R.'],['Dana','F.'],['Khalid','N.'],['Maya','T.'],['Fatima','Z.'],['Rami','D.']];
+  var CITY={gcc:['Dubai','Riyadh','Doha'],uae:['Dubai','Abu Dhabi','Sharjah'],dubai:['Dubai'],'abu-dhabi':['Abu Dhabi'],sharjah:['Sharjah'],ksa:['Riyadh','Jeddah','Khobar'],riyadh:['Riyadh'],jeddah:['Jeddah'],qatar:['Doha'],kuwait:['Kuwait City'],bahrain:['Manama'],oman:['Muscat']};
+  var COUNTRY={'Dubai':'UAE','Abu Dhabi':'UAE','Sharjah':'UAE','Riyadh':'KSA','Jeddah':'KSA','Khobar':'KSA','Doha':'Qatar','Kuwait City':'Kuwait','Manama':'Bahrain','Muscat':'Oman'};
+  var ER=[[5.6,4.9,4.2],[4.8,3.9,3.1],[3.6,3.0,2.6],[3.0,2.4,2.0],[2.2,1.7,1.3]];
+  function fmtF(n){return n>=1000000?(Math.round(n/100000)/10)+'M':n>=100000?Math.round(n/1000)+'K':(Math.round(n/100)/10)+'K';}
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  var note=$('try-understood'), cardsBox=$('try-cards'), sample=$('try-sample'), lock=$('try-lock-text');
+  function render(notes){
+    var n=nS.value,l=lS.value,f=+fS.value;
+    if(!n){$('try-n').textContent='';$('try-label').textContent='Pick a topic to see how many creators fit.';cardsBox.innerHTML='';sample.hidden=true;
+      lock.innerHTML='Tell us your brief and the Waggle team will look at it with you.<small>Request access and we will set up your workspace.</small>';note.textContent=(notes||[]).join(' ');return;}
+    var row=(D.counts[n]||{})[l]||[], c=row[f]; c=(typeof c==='number')?c:0;
+    var label=D.niches[n], where=D.locations[l], floor=fmtK(D.floors[f])+'+';
+    $('try-n').textContent=c.toLocaleString('en-US');
+    $('try-label').textContent=(c===1?'creator in this snapshot fits ':'creators in this snapshot fit ')+label+' in '+where+' with '+floor+' followers';
+    var shown=Math.min(c,3), seed=(n.length*7+l.length*13+f*5)%NAMES.length, cities=CITY[l]||['Dubai'], lo=D.floors[f], hi=D.floors[f+1]||lo*4, html='';
+    for(var i=0;i<shown;i++){var nm=NAMES[(seed+i*5)%NAMES.length], city=cities[i%cities.length], fol=Math.round(lo+(hi-lo)*[0.18,0.47,0.82][i]), er=(ER[f]||ER[1])[i], role=(POOL[n]||['Creator','Creator','Creator'])[i];
+      html+='<div class="ccard"><div class="av a'+((seed+i)%4+1)+'" aria-hidden="true">'+nm[0][0]+nm[1][0]+'</div><div><div class="cname">'+esc(nm[0]+' '+nm[1])+'</div><div class="csub">'+esc(role)+' · '+esc(city)+'</div><div class="tags"><span class="tag">Home market: '+esc(COUNTRY[city]||'GCC')+'</span><span class="tag">'+esc(label)+'</span></div></div><div class="cstats"><b>'+fmtF(fol)+'</b>followers<br><b>'+er+'%</b>engagement</div></div>';}
+    cardsBox.innerHTML=html; sample.hidden=shown===0;
+    lock.innerHTML=(c>0?'Open these creators in your workspace, with their recent posts and engagement.':'No creators in this snapshot fit this combination. Try a wider place or a smaller follower size, or tell us your brief.')+'<small>Numbers change as Scout updates. Request access and the Waggle team will set up your workspace.</small>';
+    note.textContent=(notes||[]).join(' ');
+  }
+  function syncText(){var n=nS.value; if(!n) return; q.value=D.niches[n]+' in '+D.locations[lS.value]+', '+fmtK(D.floors[+fS.value])+'+';}
+  function apply(text){
+    var t=normalise(text), notes=[];
+    NOT_TOPIC.lastIndex=0; var blocked=NOT_TOPIC.test(t);
+    var ns=blocked?[]:matches(NICHE,t), ls=matches(LOC,t), fl=parseFloor(t);
+    if(ns.length){nS.value=ns[0].k; if(ns.length>1){notes.push('Your brief mentions '+ns.map(function(x){return D.niches[x.k];}).join(' and ')+'. Showing '+D.niches[ns[0].k]+'; creators can appear in more than one topic, so the numbers do not add up.');}}
+    else {nS.value=''; notes.push(blocked?'That brief is about a service rather than a creator topic. Pick a topic below.':'We did not recognise a topic. Pick one below.');}
+    if(ls.length){lS.value=ls[0].k; if(ls.length>1)notes.push('Showing '+D.locations[ls[0].k]+' only.');}
+    else {NEAR.lastIndex=0; var nm=NEAR.exec(t); if(nm){var key=nm[0].replace(/^[^a-z؀-ۿ]+/,'').trim(); var c=NEAR_COUNTRY[key]||'gcc'; lS.value=c; notes.push('That city is not broken out in this sample, so the count covers '+D.locations[c]+'.');}
+      else {lS.value='gcc'; notes.push('No place recognised, so the count covers the whole GCC.');}}
+    if(fl){fS.value=String(fl.i); if(!fl.exact)notes.push('Counts use '+fmtK(D.floors[fl.i])+'+ as the nearest follower size; exact ranges work in your workspace.');}
+    else fS.value='0';
+    render(notes); setPressed();
+  }
+  function setPressed(){document.querySelectorAll('.try-chips [data-q]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-q')===q.value?'true':'false');});}
+  form.addEventListener('submit',function(e){e.preventDefault();apply(q.value);});
+  [nS,lS,fS].forEach(function(s){s.addEventListener('change',function(){syncText();render([]);setPressed();});});
+  document.querySelectorAll('.try-chips [data-q]').forEach(function(b){b.addEventListener('click',function(){q.value=b.getAttribute('data-q');apply(q.value);});});
+  var asOf=$('try-asof'); if(asOf&&D.asOf)asOf.textContent=D.asOf;
+  form.hidden=false;
+  apply(q.value);
+  if(location.hostname==='localhost')window.__scoutTry={apply:apply,parse:function(t){var x=normalise(t);return {niches:matches(NICHE,x).map(function(m){return m.k;}),locs:matches(LOC,x).map(function(m){return m.k;}),floor:parseFloor(x)};}};
 })();
 </script>
 </body>

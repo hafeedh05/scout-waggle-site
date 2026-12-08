@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Brand Report | Scout by Waggle</title>
+<meta name="description" content="A sample client-facing campaign report from Scout by Waggle. The brand, creators and figures are fictional.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://scout.waggle.ae/report.html">
+<meta name="theme-color" content="#FAFBFE">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+:root{
+  --day:#FAFBFE;--day-2:#eef2fa;--day-3:#e3e9f5;--surface:#fff;
+  --ink:#10152B;--ink-2:#1a2040;--body:#4a5368;--muted:#667085;
+  --line:rgba(10,15,31,.08);--line-2:rgba(10,15,31,.14);
+  --night:#05060d;--on-night:#f4f6ff;--on-night-body:#b8bfd6;--on-night-muted:#8a92ae;
+  --blue:#3155F4;--violet:#7C42F5;--cyan:#20D6E9;--indigo-text:#2846d2;--green:#0f9d6b;--amber:#b7791f;--rose:#d4405f;
+  --grad:linear-gradient(100deg,#20D6E9 0%,#3155F4 52%,#7C42F5 100%);
+  --grad-night:linear-gradient(100deg,#58e4ef 0%,#8295ff 54%,#c19bff 100%);
+  --grad-text:linear-gradient(100deg,#0a8fa3 0%,#2846d2 52%,#6a2fd8 100%);
+  --r-sm:10px;--r:16px;--r-lg:24px;
+  --shadow:0 1px 2px rgba(10,15,31,.04),0 10px 30px -12px rgba(31,40,110,.16);
+  --shadow-lg:0 40px 90px -40px rgba(40,36,140,.45);
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --shell:1200px;--gutter:clamp(16px,4vw,48px);--head:72px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head) + 16px);-webkit-text-size-adjust:100%}
+@font-face{font-family:Inter;src:url(assets/inter-var-latin.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+body{margin:0;background:var(--day);color:var(--body);font:400 17px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{color:var(--ink);margin:0;font-weight:700;letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+ul{margin:0;padding:0;list-style:none}
+.shell{width:100%;max-width:calc(var(--shell) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:10px;z-index:100}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.grad-text{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:50;height:var(--head);background:rgba(250,251,254,.82);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+.site-head .shell{height:100%;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;flex:none;min-width:0}
+.brand img{height:26px;width:auto}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:5px 11px 5px 9px;border:1px solid var(--line-2);border-radius:999px;font-size:13px;font-weight:600;color:var(--ink);background:var(--surface)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--grad)}
+.head-cta{display:flex;gap:10px;align-items:center;margin-left:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;letter-spacing:-.005em;border:1px solid transparent;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .2s;white-space:nowrap;cursor:pointer}
+.btn-dark{background:var(--ink);color:#fff;box-shadow:0 8px 20px -10px rgba(16,21,43,.6)}
+.btn-dark:hover{transform:translateY(-1px);box-shadow:0 14px 28px -12px rgba(16,21,43,.6)}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line-2)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-sm{height:40px;padding:0 18px;font-size:14px}
+
+/* sample notice */
+.notice{position:sticky;top:var(--head);z-index:49;background:#fff7e0;color:#5c4200;border-bottom:1px solid #f1dfa6;font-size:15px;font-weight:600;text-align:center;padding:10px var(--gutter)}
+
+/* report head */
+.rhead{padding:56px 0 8px}
+.eyebrow{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--indigo-text);background:rgba(49,85,244,.07);border:1px solid rgba(49,85,244,.16);padding:6px 12px;border-radius:999px}
+.rhead h1{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.04em;line-height:1.04;margin:20px 0 16px}
+.rhead .lead{font-size:clamp(17px,1.5vw,19px);max-width:640px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin-top:28px}
+.meta div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0}
+.meta dt{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.meta dd{margin:4px 0 0;font-size:16px;font-weight:650;color:var(--ink);overflow-wrap:anywhere}
+.live{display:inline-flex;align-items:center;gap:8px;color:#0b7a53}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(15,157,107,.16)}
+.updated{font-size:13.5px;color:var(--muted);margin-top:14px}
+
+/* sections */
+.sec{padding:56px 0 0}
+.sec h2{font-size:clamp(26px,3vw,34px);letter-spacing:-.035em;line-height:1.1;margin-bottom:8px}
+.sec .sub{font-size:16px;margin-bottom:24px;max-width:680px;color:var(--body)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:22px;position:relative;min-width:0}
+
+/* kpis */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0;box-shadow:var(--shadow)}
+.kpi span{font-size:13px;color:var(--muted);font-weight:600;display:block}
+.kpi b{display:block;font-size:clamp(22px,2.4vw,30px);color:var(--ink);letter-spacing:-.03em;margin-top:4px;line-height:1.1;overflow-wrap:anywhere}
+.kpi em{display:block;font-style:normal;font-size:12.5px;font-weight:600;color:#0b7a53;margin-top:4px}
+.kpi em.plain{color:var(--muted)}
+
+/* timeline chart */
+.tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end;height:220px;padding:8px 4px 0;border-bottom:1px solid var(--line-2)}
+.tl-col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0;gap:6px}
+.tl-col b{font-size:14px;color:var(--ink)}
+.tl-bar{width:min(100%,64px);border-radius:10px 10px 0 0;background:var(--grad);min-height:6px}
+.tl-labels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:8px;padding:0 4px}
+.tl-labels span{font-size:12.5px;color:var(--muted);text-align:center;line-height:1.35}
+.tl-sum{margin-top:16px;font-size:15px}
+.tl-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);margin-top:10px}
+
+/* table */
+.chip{font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.chip.done{background:rgba(15,157,107,.1);color:#0b7a53}
+.chip.prog{background:#fff3d6;color:#7a4f06}
+.twrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow);max-width:100%;position:relative}
+.twrap:focus-visible{outline-offset:2px}
+table{width:100%;min-width:720px;border-collapse:collapse;font-size:14.5px}
+caption{text-align:left;padding:14px 16px;font-size:13.5px;color:var(--muted)}
+th,td{padding:12px 16px;text-align:left;border-top:1px solid var(--line);white-space:nowrap}
+th{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--day)}
+td:first-child{color:var(--ink);font-weight:650}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.proof{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--indigo-text);border:1px solid rgba(49,85,244,.25);border-radius:999px;padding:5px 12px;background:rgba(49,85,244,.05)}
+.proof svg{width:14px;height:14px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px;box-shadow:var(--shadow);min-width:0}
+.shape{border-radius:12px;position:relative;overflow:hidden}
+.shape.story{aspect-ratio:9/16;max-height:260px;margin:0 auto;width:auto;height:260px;max-width:100%}
+.shape.reel{aspect-ratio:9/16;height:260px;margin:0 auto;max-width:100%}
+.shape.post{aspect-ratio:1/1;height:auto;width:100%;max-width:260px;margin:0 auto}
+.shape::after{content:"";position:absolute;left:12%;right:12%;bottom:12%;height:10%;border-radius:999px;background:rgba(255,255,255,.55)}
+.shape.reel::before{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(255,255,255,.85)}
+.g1{background:linear-gradient(160deg,#20D6E9,#3155F4)}
+.g2{background:linear-gradient(160deg,#7C42F5,#d4405f)}
+.g3{background:linear-gradient(160deg,#0f9d6b,#20D6E9)}
+.g4{background:linear-gradient(160deg,#f59e0b,#d4405f)}
+.g5{background:linear-gradient(160deg,#3155F4,#7C42F5)}
+.g6{background:linear-gradient(160deg,#10152B,#3155F4)}
+.g7{background:linear-gradient(160deg,#d4405f,#7C42F5)}
+.g8{background:linear-gradient(160deg,#20D6E9,#0f9d6b)}
+.tcap{margin-top:10px;display:flex;flex-direction:column;gap:2px}
+.tcap b{font-size:14px;color:var(--ink)}
+.tcap span{font-size:13px;color:var(--muted)}
+
+/* share */
+.share-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px}
+.share{display:flex;align-items:center;gap:14px;border-radius:16px;padding:18px;background:var(--ink);color:#fff;font-size:15px;font-weight:600;min-width:0}
+.share small{display:block;color:var(--on-night-body);font-weight:500;font-size:13.5px;margin-top:4px}
+.share .tg{margin-left:auto;width:42px;height:24px;border-radius:999px;background:var(--grad);position:relative;flex:none}
+.share .tg::after{content:"";position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff}
+.share > div{min-width:0}
+.share > svg{flex:none}
+.exp{font:inherit;cursor:not-allowed}
+.exports{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.exp{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line-2);background:var(--day-2);color:var(--ink-2);font-weight:600;font-size:14px;cursor:not-allowed}
+.rules{display:grid;gap:10px;font-size:15px}
+.rules li{display:flex;gap:10px;align-items:flex-start}
+.rules svg{width:18px;height:18px;color:var(--blue);flex:none;margin-top:3px}
+.note{font-size:13.5px;color:var(--muted);margin-top:12px}
+
+/* cta */
+.night{background:radial-gradient(800px 400px at 85% 0%,rgba(124,66,245,.28),transparent 70%),radial-gradient(700px 380px at 0% 100%,rgba(32,214,233,.18),transparent 70%),var(--night);color:var(--on-night-body);border-radius:32px;padding:64px clamp(24px,6vw,80px);text-align:center;overflow:hidden;position:relative}
+.night h2{color:var(--on-night);font-size:clamp(28px,4vw,46px);letter-spacing:-.04em;line-height:1.08;margin:0}
+.night p{max-width:620px;margin:16px auto 0;font-size:18px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.cta-row .btn{height:52px;padding:0 26px;font-size:16px}
+.night .btn-dark{background:#fff;color:var(--ink)}
+.night .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}
+.night .btn-ghost:hover{border-color:#fff}
+
+/* footer */
+.site-foot{padding:48px 0 40px;border-top:1px solid var(--line);margin-top:96px;background:#fff}
+.foot-row{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.foot-row p{font-size:14.5px;max-width:420px;margin-top:14px}
+.foot-row img{height:26px;width:auto}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14.5px}
+.foot-links a:hover{color:var(--ink)}
+.foot-base{margin-top:36px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.site-head,.notice{position:static}.grad-text{background:none;color:#2846d2}}
+@media (forced-colors:active){.grad-text{background:none;color:CanvasText}}
+@media (max-width:960px){
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .share-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px){
+  :root{--head:64px}
+  body{font-size:16px}
+  .brand img{height:22px}
+  .head-cta .btn-ghost{display:none}
+  .rhead{padding-top:40px}
+  .sec{padding-top:44px}
+  .tl{height:180px;gap:8px}
+  .tl-labels{gap:8px}
+  .shape.story,.shape.reel{height:200px}
+  .night{border-radius:24px;padding:48px 22px}
+  .cta-row .btn{flex:1 1 100%}
+  .site-foot{margin-top:72px}
+}
+@media (max-width:420px){
+  .kpis{gap:10px}
+  .kpi{padding:14px 12px}
+  .badge{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="shell">
+    <a class="brand" href="./" aria-label="Scout by Waggle home">
+      <img src="assets/waggle-logo.svg" alt="Waggle" width="136" height="26">
+    </a>
+    <a class="badge" href="./" aria-label="Scout by Waggle"><i></i>Scout</a>
+    <div class="head-cta">
+      <a class="btn btn-ghost btn-sm" href="./#pricing">Pricing</a>
+      <a class="btn btn-dark btn-sm" href="https://waggle.ae/contact?ref=scout-sample-report#brief">Book a demo</a>
+    </div>
+  </div>
+</header>
+<div class="notice" role="note">Sample report. The brand, creators and figures are fictional.</div>
+
+<main id="main">
+  <section class="rhead" aria-labelledby="t">
+    <div class="shell">
+      <span class="eyebrow">Client report <b>Sample</b></span>
+      <h1 id="t">Sample Coffee Co. <span class="grad-text">Ramadan Nights</span></h1>
+      <p class="lead">This is the kind of live report an agency shares with a brand through a password protected link. Sample Coffee Co. is a fictional brand made up for this page.</p>
+      <dl class="meta">
+        <div><dt>Brand</dt><dd>Sample Coffee Co. (fictional)</dd></div>
+        <div><dt>Campaign</dt><dd>Ramadan Nights</dd></div>
+        <div><dt>Dates</dt><dd>8 Feb to 9 Mar 2027</dd></div>
+        <div><dt>Markets</dt><dd>UAE and KSA</dd></div>
+        <div><dt>Status</dt><dd><span class="live"><i aria-hidden="true"></i>Live</span></dd></div>
+      </dl>
+      <p class="updated">Updated as creators post.</p>
+
+      <h2 class="sr">Campaign totals</h2>
+      <div class="kpis">
+        <div class="kpi"><span>Estimated reach</span><b>640K</b><em class="plain">Estimate, not a count</em></div>
+        <div class="kpi"><span>Posts</span><b>6</b><em>6 of 6 planned</em></div>
+        <div class="kpi"><span>Stories</span><b>19</b><em class="plain">19 of 20 planned</em></div>
+        <div class="kpi"><span>Reels</span><b>7</b><em class="plain">7 of 8 planned</em></div>
+        <div class="kpi"><span>Creators</span><b>12</b><em class="plain">UAE and KSA</em></div>
+        <div class="kpi"><span>Delivered vs planned</span><b>32 of 34</b><em>94% delivered</em></div>
+        <div class="kpi"><span>Media value</span><b>AED 96,000</b><em class="plain">From your rate card</em></div>
+        <div class="kpi"><span>Last update</span><b>Today</b><em class="plain">As creators post</em></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-tl">
+    <div class="shell">
+      <h2 id="h-tl">Delivery timeline</h2>
+      <p class="sub">Deliverables confirmed each week of the campaign window.</p>
+      <div class="panel">
+        <div class="tl" role="img" aria-label="Bar chart of deliverables confirmed per week: week of 8 Feb 5, 15 Feb 6, 22 Feb 9, 1 Mar 8, 8 Mar 4.">
+          <div class="tl-col"><b>5</b><div class="tl-bar" style="height:55px"></div></div>
+          <div class="tl-col"><b>6</b><div class="tl-bar" style="height:66px"></div></div>
+          <div class="tl-col"><b>9</b><div class="tl-bar" style="height:99px"></div></div>
+          <div class="tl-col"><b>8</b><div class="tl-bar" style="height:88px"></div></div>
+          <div class="tl-col"><b>4</b><div class="tl-bar" style="height:44px"></div></div>
+        </div>
+        <div class="tl-labels" aria-hidden="true">
+          <span>8 Feb</span><span>15 Feb</span><span>22 Feb</span><span>1 Mar</span><span>8 Mar</span>
+        </div>
+        <p class="tl-sum"><strong>Summary:</strong> 32 of 34 planned deliverables are in. Most arrived in the week of 22 February (9), followed by the week of 1 March (8). Two are still to come from creators marked In progress.</p>
+        <p class="tl-key">Weeks start on the date shown. The last bar covers 8 and 9 March.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-cr">
+    <div class="shell">
+      <h2 id="h-cr">Creators</h2>
+      <p class="sub">Twelve fictional creators, with what was planned and what has been delivered so far.</p>
+      <div class="twrap" role="region" tabindex="0" aria-label="Creator table, scrolls sideways on small screens">
+        <table>
+          <caption>Creator delivery. All names and figures are fictional.</caption>
+          <thead><tr><th scope="col">Creator</th><th scope="col">City</th><th scope="col" class="num">Followers</th><th scope="col" class="num">Planned</th><th scope="col" class="num">Delivered</th><th scope="col">Status</th><th scope="col">Proof</th></tr></thead>
+          <tbody>
+            <tr><td>Hessa B.</td><td>Dubai</td><td class="num">48.2K</td><td class="num">3</td><td class="num">3</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Omar K.</td><td>Abu Dhabi</td><td class="num">112K</td><td class="num">4</td><td class="num">4</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Layla S.</td><td>Riyadh</td><td class="num">86.5K</td><td class="num">3</td><td class="num">3</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Priya N.</td><td>Dubai</td><td class="num">31.4K</td><td class="num">2</td><td class="num">2</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Faisal A.</td><td>Jeddah</td><td class="num">205K</td><td class="num">4</td><td class="num">4</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Mariam T.</td><td>Sharjah</td><td class="num">64.8K</td><td class="num">3</td><td class="num">3</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Daniel R.</td><td>Dubai</td><td class="num">27.9K</td><td class="num">2</td><td class="num">1</td><td><span class="chip prog">In progress</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Noor H.</td><td>Riyadh</td><td class="num">152K</td><td class="num">3</td><td class="num">3</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Sara M.</td><td>Dubai</td><td class="num">73.1K</td><td class="num">3</td><td class="num">3</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Khalid J.</td><td>Dammam</td><td class="num">39.6K</td><td class="num">2</td><td class="num">2</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Aisha W.</td><td>Abu Dhabi</td><td class="num">94.3K</td><td class="num">3</td><td class="num">2</td><td><span class="chip prog">In progress</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+            <tr><td>Yousef D.</td><td>Dubai</td><td class="num">58.7K</td><td class="num">2</td><td class="num">2</td><td><span class="chip done">Delivered</span></td><td><span class="proof">View proof<span class="sr"> (not available in this sample)</span></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Proof buttons are shown for illustration only in this sample.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-g">
+    <div class="shell">
+      <h2 id="h-g">Deliverables</h2>
+      <p class="sub">Public posts and reels are found and matched to the campaign. Story files are uploaded by the team. Nobody shares an Instagram password. Tiles below are illustrations.</p>
+      <ul class="gal">
+        <li class="tile"><div class="shape post g1" role="img" aria-label="Illustration of a post"></div><div class="tcap"><b>Post found</b><span>Hessa B., Dubai</span></div></li>
+        <li class="tile"><div class="shape reel g2" role="img" aria-label="Illustration of a reel"></div><div class="tcap"><b>Reel found</b><span>Omar K., Abu Dhabi</span></div></li>
+        <li class="tile"><div class="shape story g3" role="img" aria-label="Illustration of a story"></div><div class="tcap"><b>Story uploaded</b><span>Layla S., Riyadh</span></div></li>
+        <li class="tile"><div class="shape post g4" role="img" aria-label="Illustration of a post"></div><div class="tcap"><b>Post found</b><span>Faisal A., Jeddah</span></div></li>
+        <li class="tile"><div class="shape reel g5" role="img" aria-label="Illustration of a reel"></div><div class="tcap"><b>Reel found</b><span>Noor H., Riyadh</span></div></li>
+        <li class="tile"><div class="shape story g6" role="img" aria-label="Illustration of a story"></div><div class="tcap"><b>Story uploaded</b><span>Mariam T., Sharjah</span></div></li>
+        <li class="tile"><div class="shape reel g7" role="img" aria-label="Illustration of a reel"></div><div class="tcap"><b>Reel found</b><span>Sara M., Dubai</span></div></li>
+        <li class="tile"><div class="shape story g8" role="img" aria-label="Illustration of a story"></div><div class="tcap"><b>Story uploaded</b><span>Yousef D., Dubai</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-s">
+    <div class="shell">
+      <h2 id="h-s">Share with the client</h2>
+      <p class="sub">The agency sends one link. The brand opens the live report without creating an account.</p>
+      <div class="share-grid">
+        <div class="panel">
+          <div class="share">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <div>Client link<small>Password on, expires in 7 days, switch off any time</small></div>
+            <span class="tg" aria-hidden="true"></span>
+          </div>
+          <div class="exports" role="group" aria-label="Export formats (illustration only)">
+            <button type="button" class="exp" disabled>PDF</button>
+            <button type="button" class="exp" disabled>PowerPoint</button>
+            <button type="button" class="exp" disabled>Excel</button>
+          </div>
+          <p class="note">Exports are shown for illustration. Nothing downloads from this sample.</p>
+        </div>
+        <div class="panel">
+          <h3 style="font-size:18px;margin-bottom:14px">What the brand sees</h3>
+          <ul class="rules">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Deliverables as they are confirmed</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Estimated reach, labelled as an estimate</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Media value from your own rate card</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-c">
+    <div class="shell">
+      <div class="night">
+        <h2 id="h-c">Want reports like this for your campaigns?</h2>
+        <p>Talk to the Waggle team about Scout, or ask for early access.</p>
+        <div class="cta-row">
+          <a class="btn btn-dark" href="https://waggle.ae/contact?ref=scout-sample-report#brief">Book a demo</a>
+          <a class="btn btn-ghost" href="https://waggle.ae/contact?ref=scout-sample-report-access#brief">Request access</a>
+          <a class="btn btn-ghost" href="./">Back to Scout</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-row">
+      <div>
+        <a href="./" aria-label="Scout by Waggle home"><img src="assets/waggle-logo.svg" alt="Waggle" width="136" height="26" loading="lazy"></a>
+        <p>Scout by Waggle is the creator performance and influencer operations platform for brands and agencies in the UAE, Saudi Arabia and the GCC. A product of Waggle, Dubai.</p>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="./">Scout home</a>
+        <a href="./#reports">Live reports</a>
+        <a href="./#pricing">Pricing</a>
+        <a href="https://waggle.ae/privacy">Privacy</a>
+        <a href="https://waggle.ae/terms">Terms</a>
+      </nav>
+    </div>
+    <div class="foot-base">© 2026 Waggle. Dubai, United Arab Emirates. This page is a sample and all figures on it are fictional.</div>
+  </div>
+</footer>
+</body>
+</html>
