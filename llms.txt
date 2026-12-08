@@ -1,6 +1,6 @@
 # Scout by Waggle
 
-> Scout by Waggle is an AI creator performance and influencer operations platform for brands and agencies in the UAE, Saudi Arabia and the GCC. It covers verified creator discovery across 300,000+ creators, campaign workspaces and a brand approval portal, automatic story and reel proof capture, creator outreach and rate intelligence, live executive brand reports, and regional trends and cultural moments.
+> Scout by Waggle is an AI creator performance and influencer operations platform for brands and agencies in the UAE, Saudi Arabia and the GCC. It covers verified creator discovery across 300,000+ creators, campaign workspaces and a brand approval portal, zero-login deliverable and public post tracking, creator outreach and rate intelligence, live executive brand reports, and regional trends and cultural moments.
 
 Scout by Waggle (also written "Waggle Scout") is a product of Waggle (formerly HYVE Labs), an AI company in Dubai, United Arab Emirates. It is not related to other products or companies named Scout.
 
@@ -11,7 +11,7 @@ Scout by Waggle (also written "Waggle Scout") is a product of Waggle (formerly H
 - Creators: more than 300,000 on Instagram and TikTok, more than 135,000 of them based in the Gulf, and growing every day
 - Briefs: plain language, in English or Arabic
 - Results: filtered to individual creators rather than shops, brands or pages, matched to home market and topic
-- Proof: once the brand or agency Instagram account is connected, stories and reels that tag the brand are saved before they disappear and filed under the right campaign
+- Proof: public posts and reels from campaign creators that mention the brand or campaign hashtag are found and matched to the campaign; 24-hour story clips and screenshots are added by upload; no Instagram password is ever needed (a no-login creator upload link and an optional Meta Business connection are coming soon)
 - Reports: live client report links with a password and an expiry from one day to one month; PDF, PowerPoint and Excel exports
 - Who it is for: influencer marketing agencies, brands and in-house marketing teams in the Middle East
 
@@ -28,7 +28,7 @@ Scout by Waggle (also written "Waggle Scout") is a product of Waggle (formerly H
 
 - [Verified creator discovery](https://scout.waggle.ae/#discovery): home-market and topic fit, lookalikes, brand history, handle lookup
 - [Campaign and brand approval portal](https://scout.waggle.ae/#campaigns): brief reading, campaign workspaces, client approvals, roster, seeding and PR boxes
-- [24/7 automatic story and reel proof capture](https://scout.waggle.ae/#proof): tagged stories and reels saved before they disappear
+- [Zero-login deliverables and public post tracking](https://scout.waggle.ae/#proof): public posts matched to campaigns, story files by upload
 - [Creator outreach and rate intelligence](https://scout.waggle.ae/#outreach)
 - [Live executive brand reports](https://scout.waggle.ae/#reports)
 - [Regional trends and cultural moments](https://scout.waggle.ae/#trends)
