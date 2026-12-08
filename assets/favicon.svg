@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -143 520 520" width="512" height="512" role="img" aria-label="Waggle Continuous W">
+<title>Waggle ribbon W — simplified for small sizes</title><desc>Final continuous ribbon W identity. Outlined vector artwork, Waggle, 2026.</desc>
+<defs>
+<linearGradient id="ribbon-core" gradientUnits="userSpaceOnUse" x1="183" y1="27" x2="371" y2="219">
+<stop stop-color="#218AF8"/><stop offset=".52" stop-color="#3155F4"/><stop offset="1" stop-color="#223BC9"/>
+</linearGradient>
+<linearGradient id="ribbon-fold" gradientUnits="userSpaceOnUse" x1="183" y1="88" x2="154" y2="201">
+<stop stop-color="#103BA5"/><stop offset=".55" stop-color="#1551D4"/><stop offset="1" stop-color="#1B69EC"/>
+</linearGradient>
+<linearGradient id="ribbon-cyan" gradientUnits="userSpaceOnUse" x1="13" y1="43" x2="173" y2="225">
+<stop stop-color="#20D6E9"/><stop offset="1" stop-color="#21B6EC"/>
+</linearGradient>
+<linearGradient id="ribbon-violet" gradientUnits="userSpaceOnUse" x1="448" y1="40" x2="334" y2="236">
+<stop stop-color="#7C42F5"/><stop offset="1" stop-color="#6550F4"/>
+</linearGradient>
+</defs><path fill="url(#ribbon-core)" d="M0 70
+C0 47 17 30 40 30 C62 30 79 44 89 66 L130 142
+L200 37 C219 11 236 0 253 0 C275 0 291 16 304 36 L376 142
+L416 62 C427 41 447 30 464 30 C489 30 504 47 504 68
+C504 75 502 81 499 88 L465 158
+C440 211 416 234 368 234 C335 234 310 221 291 192 L245 112
+L195 195 C178 221 153 234 129 234 C91 234 68 216 51 186
+L4 85 C1 79 0 75 0 70 Z"/><path fill="url(#ribbon-cyan)" d="M0 70 C0 47 17 30 40 30 C62 30 79 44 89 66
+L130 142 C136 154 141 168 146 180 C154 196 164 209 179 204 C186 203 191 199 195 195
+C178 221 153 234 129 234 C91 234 68 216 51 186
+L4 85 C1 79 0 75 0 70 Z"/><path fill="url(#ribbon-violet)" d="M291 192 C304 211 326 213 342 198
+C351 190 358 176 365 163 L416 62
+C427 41 447 30 464 30 C489 30 504 47 504 68
+C504 75 502 81 499 88 L465 158
+C440 211 416 234 368 234 C335 234 310 221 291 192 Z"/></svg>
