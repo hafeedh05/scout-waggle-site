@@ -34,6 +34,8 @@ Scout by Waggle (also written "Waggle Scout") is a product of Waggle (formerly H
 - [Regional trends and cultural moments](https://scout.waggle.ae/#trends)
 - [Pricing](https://scout.waggle.ae/#pricing)
 - [FAQ](https://scout.waggle.ae/#faq)
+- [Sample campaign report](https://scout.waggle.ae/report.html): what a live client report looks like; the brand, creators and figures are fictional
+- [Try a sample search](https://scout.waggle.ae/#try): creator counts by topic, place and follower size (a dated snapshot)
 
 ## Company
 
